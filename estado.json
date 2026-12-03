@@ -1123,9 +1123,13 @@
     "211e7e71-e8e4-11f1-ae12-4a222643f598",
     "12bc05c8-e90b-11f1-ae12-4a222643f598",
     "9e505ad5-e9b3-11f1-b136-2a3f4566c368",
-    "f1d13ac8-edc4-11f1-bc1c-32f9f9f0f057"
+    "f1d13ac8-edc4-11f1-bc1c-32f9f9f0f057",
+    "7f4094d3-eea1-11f1-bc1c-32f9f9f0f057",
+    "b3a0e33b-ee91-11f1-bc1c-32f9f9f0f057",
+    "f9d1dbb8-ee8f-11f1-bc1c-32f9f9f0f057",
+    "7f598ec9-ee86-11f1-bc1c-32f9f9f0f057"
   ],
-  "ultima_execucao": "2026-12-02T08:41:14.199Z",
+  "ultima_execucao": "2026-12-03T08:41:01.436Z",
   "seed": {
     "fonte": "ALRS listaProposicaoCompleto",
     "ano": "2026",
